@@ -1,0 +1,18 @@
+node_modules
+# Keep environment variables out of version control
+.env
+
+/src/generated/prisma
+/src/modules/uploads/uploads.route copy.ts
+dist
+/public/uploads/*
+tmp
+
+# Local runtime / editor noise (never belongs in the repo)
+*.log
+server.log
+stderr.log
+ts-node-dev
+logmas-backend@*
+.DS_Store
+Thumbs.db
